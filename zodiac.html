@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0b24">
+
+  <!-- SEO: a unique title and description for every page -->
+  <title>Zodiac Signs | Discover All 12 Signs</title>
+  <meta name="description" content="Discover all 12 zodiac signs with symbols, date ranges, elements and personality traits. Find your sun sign and explore the four astrological elements.">
+
+  <!-- Open Graph: how the page looks when shared on social media.
+       When you publish the site, change og:image to the full web address of the image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flora Day Astrology">
+  <meta property="og:title" content="Zodiac Signs | Discover All 12 Signs">
+  <meta property="og:description" content="Discover all 12 zodiac signs with symbols, date ranges, elements and personality traits. Find your sun sign and explore the four astrological elements.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b24'/%3E%3Cpolygon points='32,8 38,26 56,32 38,38 32,56 26,38 8,32 26,26' fill='%23d9b45a'/%3E%3C/svg%3E">
+
+  <!-- Optional fonts: Cormorant Garamond (headings) and Lato (text).
+       If they cannot load, the CSS falls back to Georgia and system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- One shared stylesheet for the whole website -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER AND NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Flora Day</a>
+
+      <!-- Mobile menu without JavaScript: a hidden checkbox + a label that acts as the button -->
+      <input class="menu-toggle" type="checkbox" id="menu-toggle">
+      <label class="menu-button" for="menu-toggle">
+        <span class="visually-hidden">Menu</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="readings.html">Readings</a></li>
+        <li><a href="horoscope.html">Weekly Horoscope</a></li>
+        <li><a href="zodiac.html" aria-current="page">Zodiac</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="social-links header-social">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.yelp.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Yelp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-small" aria-labelledby="page-title">
+      <!-- Z-INDEX layers (see css/style.css): 0 picture, 1 overlay, 2 stars, 3 text -->
+      <img class="hero-bg" src="images/backgrounds/page-hero-blue.jpg" alt="Deep blue night sky with soft nebula clouds and bright stars" width="1920" height="720">
+      <div class="hero-overlay"></div>
+      <span class="hero-star star-1" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-2" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-3" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-4" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-5" aria-hidden="true">&#10022;</span>
+      <div class="hero-content">
+        <h1 id="page-title">Discover Your Zodiac Sign</h1>
+        <p class="lead">Twelve signs, four elements and endless ways to understand yourself. Find your sign and see what the stars say.</p>
+      </div>
+    </section>
+
+    <!-- ===== INTRODUCTION ===== -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="intro-title">What Are the Zodiac Signs?</h2>
+          <p>The zodiac is a band of sky divided into twelve equal sections of 30 degrees. Each section is named after a constellation and linked to qualities astrologers use to describe temperament, motivation and style. Your sun sign is the sign the Sun was in on the day you were born.</p>
+        </div>
+        <!-- Quick links: each one jumps to a card below.
+             Note: the invisible character after each symbol (U+FE0E) asks phones to draw a plain gold symbol instead of a colorful emoji. -->
+        <nav class="sign-jump" aria-label="Jump to a zodiac sign">
+          <a href="#aries"><span aria-hidden="true">♈︎</span>Aries</a>
+          <a href="#taurus"><span aria-hidden="true">♉︎</span>Taurus</a>
+          <a href="#gemini"><span aria-hidden="true">♊︎</span>Gemini</a>
+          <a href="#cancer"><span aria-hidden="true">♋︎</span>Cancer</a>
+          <a href="#leo"><span aria-hidden="true">♌︎</span>Leo</a>
+          <a href="#virgo"><span aria-hidden="true">♍︎</span>Virgo</a>
+          <a href="#libra"><span aria-hidden="true">♎︎</span>Libra</a>
+          <a href="#scorpio"><span aria-hidden="true">♏︎</span>Scorpio</a>
+          <a href="#sagittarius"><span aria-hidden="true">♐︎</span>Sagittarius</a>
+          <a href="#capricorn"><span aria-hidden="true">♑︎</span>Capricorn</a>
+          <a href="#aquarius"><span aria-hidden="true">♒︎</span>Aquarius</a>
+          <a href="#pisces"><span aria-hidden="true">♓︎</span>Pisces</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== THE 12 ZODIAC CARDS (CSS Grid) ===== -->
+    <section class="section section-alt" id="signs" aria-labelledby="signs-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="signs-title">The Twelve Zodiac Signs</h2>
+          <p>Each card shows the symbol, date range, element and a short portrait of the sign.</p>
+        </div>
+        <div class="zodiac-grid">
+          <article class="card zodiac-card element-fire" id="aries">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/aries.jpg" alt="Stylized Aries constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♈︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Aries</h3>
+              <p class="zodiac-dates">March 21 &ndash; April 19</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/></svg>Fire</p>
+              <p>Bold, energetic and pioneering. A natural leader who loves a fresh start and a good challenge.</p>
+              <a class="btn btn-outline btn-small" href="#fire">Explore Fire Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-earth" id="taurus">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/taurus.jpg" alt="Stylized Taurus constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♉︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Taurus</h3>
+              <p class="zodiac-dates">April 20 &ndash; May 20</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/><line x1="4.5" y1="10" x2="19.5" y2="10"/></svg>Earth</p>
+              <p>Steady, sensual and loyal, with a deep love of comfort, beauty and the good things in life.</p>
+              <a class="btn btn-outline btn-small" href="#earth">Explore Earth Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-air" id="gemini">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/gemini.jpg" alt="Stylized Gemini constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♊︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Gemini</h3>
+              <p class="zodiac-dates">May 21 &ndash; June 20</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/><line x1="4.5" y1="14" x2="19.5" y2="14"/></svg>Air</p>
+              <p>Curious, witty and adaptable. Always chasing the next idea, conversation or adventure.</p>
+              <a class="btn btn-outline btn-small" href="#air">Explore Air Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-water" id="cancer">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/cancer.jpg" alt="Stylized Cancer constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♋︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Cancer</h3>
+              <p class="zodiac-dates">June 21 &ndash; July 22</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/></svg>Water</p>
+              <p>Nurturing and intuitive, guided by emotion and a strong sense of home and belonging.</p>
+              <a class="btn btn-outline btn-small" href="#water">Explore Water Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-fire" id="leo">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/leo.jpg" alt="Stylized Leo constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♌︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Leo</h3>
+              <p class="zodiac-dates">July 23 &ndash; August 22</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/></svg>Fire</p>
+              <p>Warm, confident and generous. Born to shine, and happiest when inspiring others.</p>
+              <a class="btn btn-outline btn-small" href="#fire">Explore Fire Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-earth" id="virgo">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/virgo.jpg" alt="Stylized Virgo constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♍︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Virgo</h3>
+              <p class="zodiac-dates">August 23 &ndash; September 22</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/><line x1="4.5" y1="10" x2="19.5" y2="10"/></svg>Earth</p>
+              <p>Thoughtful, practical and detail-minded, with a quiet desire to be of service.</p>
+              <a class="btn btn-outline btn-small" href="#earth">Explore Earth Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-air" id="libra">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/libra.jpg" alt="Stylized Libra constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♎︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Libra</h3>
+              <p class="zodiac-dates">September 23 &ndash; October 22</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/><line x1="4.5" y1="14" x2="19.5" y2="14"/></svg>Air</p>
+              <p>Charming and fair-minded. Always seeking harmony, balance and beautiful things.</p>
+              <a class="btn btn-outline btn-small" href="#air">Explore Air Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-water" id="scorpio">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/scorpio.jpg" alt="Stylized Scorpio constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♏︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Scorpio</h3>
+              <p class="zodiac-dates">October 23 &ndash; November 21</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/></svg>Water</p>
+              <p>Intense, magnetic and resourceful, drawn to depth, truth and transformation.</p>
+              <a class="btn btn-outline btn-small" href="#water">Explore Water Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-fire" id="sagittarius">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/sagittarius.jpg" alt="Stylized Sagittarius constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♐︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Sagittarius</h3>
+              <p class="zodiac-dates">November 22 &ndash; December 21</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/></svg>Fire</p>
+              <p>Adventurous and optimistic, in search of freedom, meaning and the next horizon.</p>
+              <a class="btn btn-outline btn-small" href="#fire">Explore Fire Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-earth" id="capricorn">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/capricorn.jpg" alt="Stylized Capricorn constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♑︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Capricorn</h3>
+              <p class="zodiac-dates">December 22 &ndash; January 19</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/><line x1="4.5" y1="10" x2="19.5" y2="10"/></svg>Earth</p>
+              <p>Disciplined and ambitious, building lasting success patiently, one step at a time.</p>
+              <a class="btn btn-outline btn-small" href="#earth">Explore Earth Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-air" id="aquarius">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/aquarius.jpg" alt="Stylized Aquarius constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♒︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Aquarius</h3>
+              <p class="zodiac-dates">January 20 &ndash; February 18</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/><line x1="4.5" y1="14" x2="19.5" y2="14"/></svg>Air</p>
+              <p>Original and independent. A visionary with a humanitarian heart and a taste for the unusual.</p>
+              <a class="btn btn-outline btn-small" href="#air">Explore Air Signs</a>
+            </div>
+          </article>
+          <article class="card zodiac-card element-water" id="pisces">
+            <div class="zodiac-card-media">
+              <div class="zodiac-card-banner">
+                <img src="images/zodiac/pisces.jpg" alt="Stylized Pisces constellation made of gold stars" width="600" height="300" loading="lazy">
+              </div>
+              <span class="zodiac-symbol" aria-hidden="true">♓︎</span>
+            </div>
+            <div class="card-body">
+              <h3>Pisces</h3>
+              <p class="zodiac-dates">February 19 &ndash; March 20</p>
+              <p class="element-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/></svg>Water</p>
+              <p>Dreamy, compassionate and artistic, deeply tuned in to feelings and imagination.</p>
+              <a class="btn btn-outline btn-small" href="#water">Explore Water Signs</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THE FOUR ELEMENTS ===== -->
+    <section class="section" id="elements" aria-labelledby="elements-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="elements-title">The Four Elements</h2>
+          <p>Every sign belongs to one of four elements. Signs that share an element share a natural way of seeing and moving through the world.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card element-card element-fire" id="fire">
+            <div class="card-body">
+              <svg class="element-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/></svg>
+              <h3>Fire</h3>
+              <p>Passion, courage and inspiration. Fire signs are energetic, enthusiastic and quick to act. They bring warmth and motivation wherever they go.</p>
+              <ul class="sign-links" aria-label="Fire signs">
+                <li><a href="#aries">Aries</a></li>
+                <li><a href="#leo">Leo</a></li>
+                <li><a href="#sagittarius">Sagittarius</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="card element-card element-earth" id="earth">
+            <div class="card-body">
+              <svg class="element-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/><line x1="4.5" y1="10" x2="19.5" y2="10"/></svg>
+              <h3>Earth</h3>
+              <p>Stability, patience and practicality. Earth signs are grounded and reliable, and they love building lasting foundations.</p>
+              <ul class="sign-links" aria-label="Earth signs">
+                <li><a href="#taurus">Taurus</a></li>
+                <li><a href="#virgo">Virgo</a></li>
+                <li><a href="#capricorn">Capricorn</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="card element-card element-air" id="air">
+            <div class="card-body">
+              <svg class="element-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="12,3 22,20 2,20"/><line x1="4.5" y1="14" x2="19.5" y2="14"/></svg>
+              <h3>Air</h3>
+              <p>Ideas, communication and connection. Air signs are curious and social, and they love to exchange thoughts and perspectives.</p>
+              <ul class="sign-links" aria-label="Air signs">
+                <li><a href="#gemini">Gemini</a></li>
+                <li><a href="#libra">Libra</a></li>
+                <li><a href="#aquarius">Aquarius</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="card element-card element-water" id="water">
+            <div class="card-body">
+              <svg class="element-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><polygon points="2,4 22,4 12,21"/></svg>
+              <h3>Water</h3>
+              <p>Emotion, intuition and empathy. Water signs feel deeply and navigate life through instinct, memory and imagination.</p>
+              <ul class="sign-links" aria-label="Water signs">
+                <li><a href="#cancer">Cancer</a></li>
+                <li><a href="#scorpio">Scorpio</a></li>
+                <li><a href="#pisces">Pisces</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALL TO ACTION ===== -->
+    <section class="section section-alt" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel">
+          <h2 id="cta-title">Curious How Your Sign Shapes Your Chart?</h2>
+          <p>Your sun sign is only the beginning. Book a birth chart reading to explore your Moon, rising sign and planets.</p>
+          <a class="btn btn-gold" href="readings.html#birth-chart">Book a Birth Chart Reading</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">Flora Day</a>
+      <ul class="footer-links">
+        <li><a href="index.html">Homepage</a></li>
+        <li><a href="accessibility.html">Accessibility Statement</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.yelp.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Yelp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></a>
+      </div>
+      <p class="copyright">&copy; 2026 Flora Day. Astrology is offered for reflection and entertainment.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

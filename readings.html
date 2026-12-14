@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0b24">
+
+  <!-- SEO: a unique title and description for every page -->
+  <title>Astrology Readings | Birth Chart, Relationship and Yearly Transit</title>
+  <meta name="description" content="Choose a birth chart, relationship or yearly transit reading with Flora Day. One-hour sessions for love, career, family and life timing.">
+
+  <!-- Open Graph: how the page looks when shared on social media.
+       When you publish the site, change og:image to the full web address of the image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flora Day Astrology">
+  <meta property="og:title" content="Astrology Readings | Birth Chart, Relationship and Yearly Transit">
+  <meta property="og:description" content="Choose a birth chart, relationship or yearly transit reading with Flora Day. One-hour sessions for love, career, family and life timing.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b24'/%3E%3Cpolygon points='32,8 38,26 56,32 38,38 32,56 26,38 8,32 26,26' fill='%23d9b45a'/%3E%3C/svg%3E">
+
+  <!-- Optional fonts: Cormorant Garamond (headings) and Lato (text).
+       If they cannot load, the CSS falls back to Georgia and system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- One shared stylesheet for the whole website -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER AND NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Flora Day</a>
+
+      <!-- Mobile menu without JavaScript: a hidden checkbox + a label that acts as the button -->
+      <input class="menu-toggle" type="checkbox" id="menu-toggle">
+      <label class="menu-button" for="menu-toggle">
+        <span class="visually-hidden">Menu</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="readings.html" aria-current="page">Readings</a></li>
+        <li><a href="horoscope.html">Weekly Horoscope</a></li>
+        <li><a href="zodiac.html">Zodiac</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="social-links header-social">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.yelp.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Yelp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-small" aria-labelledby="page-title">
+      <!-- Z-INDEX layers (see css/style.css): 0 picture, 1 overlay, 2 stars, 3 text -->
+      <img class="hero-bg" src="images/backgrounds/page-hero-warm.jpg" alt="Warm purple and gold nebula glowing across a starry sky" width="1920" height="720">
+      <div class="hero-overlay"></div>
+      <span class="hero-star star-1" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-2" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-3" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-4" aria-hidden="true">&#10022;</span>
+      <span class="hero-star star-5" aria-hidden="true">&#10022;</span>
+      <div class="hero-content">
+        <h1 id="page-title">Readings</h1>
+        <p class="lead">Every reading begins with your birth chart and a calm conversation about what you want to explore. Choose the session that fits your question, then book a time below.</p>
+      </div>
+    </section>
+
+    <!-- ===== THE THREE READINGS ===== -->
+    <section class="section" aria-label="Available readings">
+      <div class="container">
+        <article class="reading" id="birth-chart">
+          <div class="reading-image">
+            <img src="images/backgrounds/reading-birth-chart.jpg" alt="Glowing full moon in a purple night sky" width="1000" height="1000" loading="lazy">
+          </div>
+          <div class="reading-body">
+            <h2>Birth Chart Reading</h2>
+            <p class="reading-meta">1 hour / $150</p>
+            <p>A deep look at the sky on the day you were born. We explore your Sun, Moon and rising signs, the planets and houses, and the strengths and patterns they describe.</p>
+            <p>You will leave with a clearer picture of your personality, motivations and purpose, plus practical reflections for work, home and relationships.</p>
+            <a class="btn btn-outline btn-small" href="#book">Book This Reading</a>
+          </div>
+        </article>
+        <article class="reading" id="relationship">
+          <div class="reading-image">
+            <img src="images/backgrounds/reading-relationship.jpg" alt="Two overlapping gold rings and a star in a violet nebula" width="1000" height="1000" loading="lazy">
+          </div>
+          <div class="reading-body">
+            <h2>Relationship Reading</h2>
+            <p class="reading-meta">1 hour / $150</p>
+            <p>A conversation about how two charts meet. We compare the Sun, Moon and Venus placements of two people to understand attraction, communication and the areas where you can grow together.</p>
+            <p>Suitable for partners, friends, family members or colleagues. You can come alone with a birth date, or together.</p>
+            <a class="btn btn-outline btn-small" href="#book">Book This Reading</a>
+          </div>
+        </article>
+        <article class="reading" id="yearly-transit">
+          <div class="reading-image">
+            <img src="images/backgrounds/reading-yearly-transit.jpg" alt="Golden zodiac wheel over a blue and purple nebula" width="1000" height="1000" loading="lazy">
+          </div>
+          <div class="reading-body">
+            <h2>Yearly Transit Reading</h2>
+            <p class="reading-meta">1 hour / $150</p>
+            <p>A guide to the year ahead. We look at where the slower planets are moving through your chart and what themes they bring to love, career, health and money.</p>
+            <p>It works well at the start of a year or around a birthday, when you want a clear overview before making plans.</p>
+            <a class="btn btn-outline btn-small" href="#book">Book This Reading</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== VIDEO (IFRAME) ===== -->
+    <section class="section section-alt" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="video-title">What to Expect in a Reading</h2>
+          <p>A short guided introduction to the birth chart and how a consultation works.</p>
+        </div>
+        <!-- The wrapper keeps the video a 16:9 shape on every screen size.
+             HOW TO USE YOUR OWN VIDEO: replace VIDEO_ID below with the ID of a YouTube video
+             (the letters after "v=" in the video link). Until then, YouTube shows "Video unavailable". -->
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+            title="What to expect in an astrology reading (video)"
+            width="560"
+            height="315"
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOOK AN APPOINTMENT ===== -->
+    <section class="section" id="book" aria-labelledby="book-title">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2 id="book-title">Book an Appointment with Flora</h2>
+          <p class="contact-lead">For Readings and Consultations</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span><strong>Phone</strong> <a href="tel:1234567890">123-456-7890</a></span>
+            </li>
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+              <!-- Replace with your real email address -->
+              <span><strong>Email</strong> <a href="mailto:info@example.com">info@example.com</a></span>
+            </li>
+            <li>
+              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span><strong>Address</strong> <span>500 Terry Francine Street, San Francisco, CA 94158</span></span>
+            </li>
+          </ul>
+        </div>
+        <!-- This form is a visual demonstration only.
+             There is no backend, so the button does nothing (type="button").
+             To make a real form later: add action="..." and method="post" to the form tag,
+             change the button to type="submit" and connect a form service. -->
+        <form class="card contact-form" id="booking-form" aria-labelledby="booking-form-title">
+          <h3 id="booking-form-title">Send a Message</h3>
+
+          <div class="form-note" id="booking-form-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <p><strong>Design demo only.</strong> This form is a visual frontend demonstration. It does not send or store any message.</p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First name<span aria-hidden="true">*</span></label>
+              <input type="text" id="first-name" name="first-name" autocomplete="given-name" required>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last name<span aria-hidden="true">*</span></label>
+              <input type="text" id="last-name" name="last-name" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email<span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>  <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <button class="btn btn-gold" type="button" aria-describedby="booking-form-note">Submit (Demo)</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">Flora Day</a>
+      <ul class="footer-links">
+        <li><a href="index.html">Homepage</a></li>
+        <li><a href="accessibility.html">Accessibility Statement</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.yelp.com/" target="_blank" rel="noopener noreferrer" aria-label="Flora Day on Yelp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></a>
+      </div>
+      <p class="copyright">&copy; 2026 Flora Day. Astrology is offered for reflection and entertainment.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
